@@ -1,0 +1,33 @@
+/* Navbar container with modern flex layout */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 10px 0;
+    background-color: #282c34;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Stylish link buttons */
+.nav-link {
+    padding: 12px 25px;
+    background-color: #61dafb;
+    color: #282c34;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+/* Hover effect with smooth color and scaling */
+.nav-link:hover {
+    background-color: #21a1f1;
+    transform: scale(1.05);
+}
+
+/* Active link style */
+.nav-link.active {
+    background-color: #1b6ca8;
+    color: white;
+}
